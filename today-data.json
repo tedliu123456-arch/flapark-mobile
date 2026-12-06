@@ -4,15 +4,15 @@
   "mainGuardians": 37,
   "secondaryGuardians": 15,
   "guardiansTotal": 52,
-  "children": 57,
-  "totalPeople": 109,
+  "children": 56,
+  "totalPeople": 108,
   "countingMode": "全家長制（每筆家長欄位依分隔符拆分後逐一計數）",
-  "updatedAt": "2026-12-06 17:06 GMT+8",
+  "updatedAt": "2026-12-06 17:36 GMT+8",
   "source": "flapark.com/admin/visits",
   "ageBuckets": {
-    "0-2": 6,
+    "0-2": 7,
     "3-5": 22,
-    "6-8": 20,
+    "6-8": 18,
     "9+": 9
   },
   "newCnt": 27,
@@ -26,9 +26,9 @@
     "13": 7,
     "14": 6,
     "15": 4,
-    "16": 6,
-    "17": 1,
+    "16": 5,
+    "17": 2,
     "18": 0
   },
-  "revenue": 27500
+  "revenue": 27200
 }
