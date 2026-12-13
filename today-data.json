@@ -1,34 +1,34 @@
 {
   "date": "2026-12-13",
-  "visitCount": 20,
-  "mainGuardians": 20,
+  "visitCount": 21,
+  "mainGuardians": 21,
   "secondaryGuardians": 10,
-  "guardiansTotal": 30,
-  "children": 33,
-  "totalPeople": 63,
+  "guardiansTotal": 31,
+  "children": 35,
+  "totalPeople": 66,
   "countingMode": "全家長制（每筆家長欄位依分隔符拆分後逐一計數）",
-  "updatedAt": "2026-12-13 15:11 GMT+8",
+  "updatedAt": "2026-12-13 15:41 GMT+8",
   "source": "flapark.com/admin/visits",
   "ageBuckets": {
     "0-2": 4,
     "3-5": 13,
-    "6-8": 10,
+    "6-8": 12,
     "9+": 6
   },
   "newCnt": 18,
-  "oldCnt": 2,
-  "newPct": 90,
-  "oldPct": 10,
+  "oldCnt": 3,
+  "newPct": 85.7,
+  "oldPct": 14.3,
   "hourMap": {
     "10": 4,
     "11": 2,
     "12": 2,
     "13": 4,
     "14": 5,
-    "15": 0,
+    "15": 1,
     "16": 0,
     "17": 0,
     "18": 0
   },
-  "revenue": 15900
+  "revenue": 16700
 }
