@@ -7,7 +7,7 @@
   "children": 62,
   "totalPeople": 113,
   "countingMode": "全家長制（每筆家長欄位依分隔符拆分後逐一計數）",
-  "updatedAt": "2026-12-19 17:46 GMT+8",
+  "updatedAt": "2026-12-19 18:15 GMT+8",
   "source": "flapark.com/admin/visits",
   "ageBuckets": {
     "0-2": 12,
